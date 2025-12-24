@@ -31,6 +31,9 @@
 /react-frontend/dist/
 /react-frontend/build/
 
+# Temp API Server (should not be committed)
+/temp-api-server/
+
 # IDE
 .vscode/
 .idea/
